@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.1
+
+### Security
+- Restrict default dynamic DLL searches to System32 and enable Control Flow Guard and CET compatibility for x64 builds.
+- Verify the release binary with Microsoft Defender before publication.
+
 ## 1.4.0
 
 ### Added
